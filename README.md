@@ -1,4 +1,4 @@
-# Weather MCP Assistant (Homework 3, Question 3)
+# Weather MCP Assistant (Homework 3, Question 2 - 3)
 
 A local Python MCP server exposes two weather tools backed by Open-Meteo. A separate Python MCP client discovers and invokes these tools over **stdio**, while Google's Gemini API selects the tools using function calling and writes the final answer.
 
